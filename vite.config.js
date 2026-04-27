@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/3er_Parcial_upload/',  
+  base: '/3er_Parcial_/',  
 })
