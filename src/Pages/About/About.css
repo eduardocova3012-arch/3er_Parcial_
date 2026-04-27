@@ -1,0 +1,18 @@
+.about {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.about h1 {
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+.about p {
+  margin-bottom: 1rem;
+  color: #6b7280;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}

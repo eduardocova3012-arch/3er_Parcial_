@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --azul: #3b82f6;
+  --azul-oscuro: #1e3a8a;
+  --verde: #10b981;
+  --gris: #6b7280;
+  --gris-claro: #f3f4f6;
+  --blanco: #ffffff;
+  --negro: #1f2937;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--gris-claro);
+  color: var(--negro);
+}
